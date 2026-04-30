@@ -1,0 +1,49 @@
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+.Python
+.venv/
+
+# IDE directories
+.vscode/
+
+# Logging and runtime directories and files
+logs/
+runs/
+temp/
+temp_*
+
+# Model files and directories
+*.h5
+*.keras
+automodel/
+models/
+scaler/
+
+# Sensitive files
+credentials.json
+recipients.json
+docs/\[DELETE].md
+
+# Additional directories
+
+# Additional files
+*.mat
+*.dat
+.codex
+
+# LaTeX build artifacts (dataset analysis paper)
+src/architectures/dataset_analysis/paper/*.aux
+src/architectures/dataset_analysis/paper/*.bbl
+src/architectures/dataset_analysis/paper/*.blg
+src/architectures/dataset_analysis/paper/*.fdb_latexmk
+src/architectures/dataset_analysis/paper/*.fls
+src/architectures/dataset_analysis/paper/*.log
+src/architectures/dataset_analysis/paper/*.out
+src/architectures/dataset_analysis/paper/*.synctex.gz
+src/architectures/dataset_analysis/paper/paper.pdf
